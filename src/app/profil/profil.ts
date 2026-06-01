@@ -6,8 +6,8 @@ import { Component } from '@angular/core';
   standalone: true
 })
 export class ProfilComponent {
-  nom: string = 'Dupont';
-  prenom: string = 'Jean';
-  email: string = 'jean.dupont@email.com';
-  niveau: string = 'Licence 3';
+  nom: string = 'Maouhoub';
+  prenom: string = 'wissal';
+  email: string = 'wissal05@email.com';
+  niveau: string = 'premier anne cycle ingenieur ';
 }

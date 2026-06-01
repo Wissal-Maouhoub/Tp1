@@ -1,19 +1,22 @@
 import { Component } from '@angular/core';
 import { ProfilComponent } from './profil/profil';
+import { SalutationComponent } from './salutation/salutation';
+
+
+
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [ProfilComponent],
-  template: `
-    <p>Prénom : {{ prenom }}</p>
-    <p>Note max : {{ noteMax }} — Moitié : {{ noteMax / 2 }}</p>
-    <p>Est étudiant : {{ estEtudiant }}</p>
-
-    <app-profil></app-profil>
-  `,
+  imports: [ProfilComponent,SalutationComponent],
+  templateUrl: './app.html',
+  styleUrls: ['./app.css'],
 })
 export class App {
+  titre = 'Mon Application Angular 20';
+  description = 'Ma première application Angular !';
+  annee = 2025;
+  version = 'Angular v20';
   prenom: string = 'Wissal';
   noteMax: number = 20;
   estEtudiant: boolean = true;

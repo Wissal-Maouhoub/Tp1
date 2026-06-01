@@ -1,6 +1,13 @@
-<p>Prénom : {{ prenom }}</p>
-<p>Note max : {{ noteMax }} — Moitié : {{ noteMax / 2 }}</p>
-<p>Est étudiant : {{ estEtudiant }}</p>
+<main>
+ <h1>{{ titre }}</h1>
+ <p>{{ description }}</p>
+ <p>Version : <strong>{{ version }}</strong> — Année : {{ annee }}</p>
+ <!-- Expressions Angular : -->
+ <p>5 × 3 = {{ 5 * 3 }}</p>
+ <p>{{ titre.toUpperCase() }}</p>
+  <app-salutation></app-salutation> <!-- composant enfant -->
+
+</main>
 
 <p>Prénom : {{ prenom }}</p>
 <p>Note max : {{ noteMax }} — Moitié : {{ noteMax / 2 }}</p>
